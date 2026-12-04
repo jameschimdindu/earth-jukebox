@@ -292,7 +292,7 @@
   "2024-11-30",
   "2026-12-01"
  ],
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "update": "pipeline/rolling.py, daily (.github/workflows/update-data.yml)",
  "daily": {
   "first": "2024-11-30",
