@@ -5,10 +5,6 @@
  "frames_read": 372,
  "hours_per_note": 6,
  "note_starts_utc": [
-  "2026-11-25T09:00Z",
-  "2026-11-25T15:00Z",
-  "2026-11-25T21:00Z",
-  "2026-11-26T03:00Z",
   "2026-11-26T09:00Z",
   "2026-11-26T15:00Z",
   "2026-11-26T21:00Z",
@@ -66,13 +62,13 @@
   "2026-12-09T21:00Z",
   "2026-12-10T03:00Z",
   "2026-12-10T09:00Z",
-  "2026-12-10T15:00Z"
+  "2026-12-10T15:00Z",
+  "2026-12-10T21:00Z",
+  "2026-12-11T03:00Z",
+  "2026-12-11T09:00Z",
+  "2026-12-11T15:00Z"
  ],
  "week_starts": [
-  "2026-11-25",
-  "2026-11-25",
-  "2026-11-25",
-  "2026-11-26",
   "2026-11-26",
   "2026-11-26",
   "2026-11-26",
@@ -130,7 +126,11 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-10",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-11",
+  "2026-12-11"
  ],
  "forecast": [
   false,
@@ -196,7 +196,7 @@
   true,
   true
  ],
- "forecast_rule": "a note is marked forecast when its last hour is after 10 Dec 2026 07:30 UTC, when NASA wrote the frames",
+ "forecast_rule": "a note is marked forecast when its last hour is after 11 Dec 2026 07:30 UTC, when NASA wrote the frames",
  "grid": {
   "rows": 180,
   "cols": 360,
@@ -418,8 +418,8 @@
   ]
  },
  "error_vs_geos_fp": "see docs/PROCESS.md (round 65)",
- "first_frame_utc": "2026-11-25T09:00:00",
- "time_check_vs_geos_fp_c": 0.71,
- "updated": "2026-12-11",
+ "first_frame_utc": "2026-11-26T09:00:00",
+ "time_check_vs_geos_fp_c": 0.72,
+ "updated": "2026-12-12",
  "update": "pipeline/rolling.py, daily (.github/workflows/update-data.yml)"
 }
