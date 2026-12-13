@@ -420,6 +420,6 @@
  "error_vs_geos_fp": "see docs/PROCESS.md (round 65)",
  "first_frame_utc": "2026-11-26T09:00:00",
  "time_check_vs_geos_fp_c": 0.72,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "update": "pipeline/rolling.py, daily (.github/workflows/update-data.yml)"
 }
